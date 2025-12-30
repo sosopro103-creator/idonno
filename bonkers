@@ -1,0 +1,5 @@
+PC:
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sosopro103-creator/chest-farm/refs/heads/main/dynamic%20Chest"))()
+
+MOBILE:
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sosopro103-creator/dynamic-chest.mobile/refs/heads/main/Dynamic-Chest.mobile"))()
